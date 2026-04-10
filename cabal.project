@@ -1,0 +1,5 @@
+packages: .
+source-repository-package
+  type: git
+  location: https://github.com/nbos/variety.git
+  tag: d1e27102e7a32c01f0d20acaf36e5d5a45feecb2
